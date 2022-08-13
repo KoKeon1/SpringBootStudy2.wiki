@@ -1,5 +1,5 @@
 ## Annotation을 이용한 클라이언트 서버로부터 전달받은 파라미터 처리방식 2가지
-1.@requestparam : get 방식으로 넘어온 ID=Value 형태의 파라미터를 처리할때 사용
+1.@requestparam : get 또는 post 방식으로 넘어온 ID=Value 형태의 파라미터를 처리할때 사용
 - 예시 /gun/id="1234"
 ```java
 @RequestMapping("/gun")
