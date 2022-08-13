@@ -3,8 +3,8 @@
 - 예시
 ```java
 @RequestMapping("/gun")
-public void test(@RequestParam("id" String id)){
->...
+public void test(@RequestParam("id") String id){
+   ...
 }
 ```
 2.@pathvariable : get 방식으로 넘어온 특정 경로를 파라미터로 사용
