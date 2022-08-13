@@ -6,15 +6,16 @@
 public void test(@RequestParam("id") String id){
    ...
 }
-```. 
+```
+    
 추가로 null값이 넘어왔을 경우를 대비하여 디폴트값을 줄 수 있다. 
 ```java
 @RequestMapping("/gun")
 public void test(@RequestParam(value = "id", required=false, defaultValue="") String id){
    ...
 }
-```. 
-
+``` 
+   
 - 예시
 2.@pathvariable : get 방식으로 넘어온 특정 경로를 파라미터로 사용(Rest 요청에 주로 사용)
 ```java
