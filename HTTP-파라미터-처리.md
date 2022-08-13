@@ -32,6 +32,31 @@ public void test(@pathvariable("id") String id){
 
 -------------------------------------------------------------
 ## Command 객체를 이용한 처리방법
-- 넘어온 파라미터를 RequestParam으로 처리하기에는 코드가 길어지고 가독성이 떨어져 나오게 된 방법이 Command 객체사용 방식
-* 필요조건 : post전송방식 / key값과 동일한 이름을 소유한 자바클래스 / 동일한 이름의 속성에 대한 setter메소드
+1. 넘어온 파라미터를 RequestParam으로 처리하기에는 코드가 길어지고 가독성이 떨어져 나오게 된 방법이 Command 객체사용 방식
+- 필요조건 : post전송방식 / key값과 동일한 이름을 소유한 자바클래스 / 동일한 이름의 속성에 대한 setter메소드
 
+- Command 객체용 클래스 (보통 DTO를 많이 사용)
+```java
+@Getter @Setter
+public class Person {
+    public int age;
+    public String name;
+    public String sex;
+
+    public void person(){
+    }
+    public String info(){
+        String result = "age : "+ this.age + " name : " + this.name + " sex : " + this.sex;
+        return result;
+    }
+}
+```
+
+
+- post방식으로 파라미터 받아 처리하는 부분
+```java
+@PostMapping("/commandtest")
+    public String testperson( Person person){
+        return person.info();
+    }
+```
