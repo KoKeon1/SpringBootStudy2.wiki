@@ -7,7 +7,9 @@ public void test(@RequestParam("id") String id){
    ...
 }
 ```
-    
+
+
+
 추가로 null값이 넘어왔을 경우를 대비하여 디폴트값을 줄 수 있다. 
 ```java
 @RequestMapping("/gun")
