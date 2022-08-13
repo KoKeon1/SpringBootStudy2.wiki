@@ -1,4 +1,4 @@
-## Annotation을 이용한 클라이언트 서버로부터 전달받은 파라미터 처리방식 2가지
+# Annotation을 이용한 클라이언트 서버로부터 전달받은 파라미터 처리방식 2가지
 1.@requestparam : get 또는 post 방식으로 넘어온 ID=Value 형태의 파라미터를 처리할때 사용
 - 예시 /gun/id="1234"
 ```java
@@ -31,7 +31,7 @@ public void test(@pathvariable("id") String id){
 
 
 -------------------------------------------------------------
-## Command 객체를 이용한 처리방법
+# Command 객체를 이용한 처리방법
 1. 넘어온 파라미터를 RequestParam으로 처리하기에는 코드가 길어지고 가독성이 떨어져 나오게 된 방법이 Command 객체사용 방식
 - 필요조건 : post전송방식 / key값과 동일한 이름을 소유한 자바클래스 / 동일한 이름의 속성에 대한 setter메소드
 
@@ -60,3 +60,8 @@ public class Person {
         return person.info();
     }
 ```
+
+
+
+- Postman 출력 결과
+<img width="1251" alt="image" src="https://user-images.githubusercontent.com/109401939/184478472-b2ec341d-9b58-4d6b-9ad6-fa7e7ada3ebe.png">
