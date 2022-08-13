@@ -16,6 +16,7 @@ public void test(@RequestParam(value = "id", required=false, defaultValue="") St
 }
 ``` 
    
+   
 2.@pathvariable : get 방식으로 넘어온 특정 경로를 파라미터로 사용(Rest 요청에 주로 사용)
 - 예시 /gun/1234
 ```java
